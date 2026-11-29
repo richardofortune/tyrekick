@@ -3,7 +3,20 @@
 Notable changes to the `tyrekick` widget. The MCP server (`tyrekick-mcp`) is
 versioned separately; see [`mcp/`](mcp/).
 
-## Unreleased
+## 0.9.0
+
+- **Worker: open ingest can no longer overwrite or bloat the store.** Redeploy
+  the worker to pick this up. `POST /feedback` used to write whatever `id` the
+  client sent, and with shared review on, `/shared` hands every pin's id to
+  anyone holding the review link. So one reviewer could replace another's
+  comment under their name, or reset a resolved one to open. Ingest now only
+  creates: a POST whose id already exists is acknowledged and changes nothing
+  (the widget's own retry still works), and an id that is not a UUID is
+  replaced with a server-minted one. Requests over 32 KB get
+  `413 {"ok":false,"error":"payload_too_large"}`; before, only `body` was
+  truncated and every other field was stored verbatim. `created_at` is kept
+  only when plausible, and `app_version`, `reviewer_name`, `project_name`,
+  `page_errors` and the anchor's text are bounded server-side.
 
 - **The thread popover shows a comment in full.** Clicking a pin opened a
   280px popover that clamped each comment to four lines, like the drawer, so

@@ -1,6 +1,6 @@
 {
   "name": "tyrekick-mcp",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "mcpName": "io.github.richardofortune/tyrekick",
   "description": "MCP server for Tyrekick — pull reviewer feedback from your Cloudflare Worker into Claude Code (or any MCP client) and resolve it as you fix things.",
   "type": "module",
