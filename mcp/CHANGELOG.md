@@ -3,6 +3,17 @@
 All notable changes to `tyrekick-mcp` are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/); this package follows semver.
 
+## [0.3.2] — 2026-11-29
+
+### Security
+
+- **Cleared every advisory in the dependency tree again.** `zod` 3.25 → 4.6.7
+  (GHSA-mrhx-c7xc-m3w5, memory exhaustion on oversized collections; no 3.x
+  fix), `@modelcontextprotocol/sdk` 1.30.0 → 1.32.1, `hono` 4.13.0 → 4.13.23,
+  `@hono/node-server` 2.1.0 → 2.1.11, plus `body-parser`, `qs`, `fast-uri`,
+  `ip-address` and `proxy-addr`. `npm audit` goes from 18 findings (3
+  critical) to zero. The six tools and their input schemas are unchanged.
+
 ## [0.3.1] — 2026-08-07
 
 ### Fixed
