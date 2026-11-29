@@ -2,7 +2,7 @@
   "name": "tyrekick-mcp",
   "version": "0.3.1",
   "mcpName": "io.github.richardofortune/tyrekick",
-  "description": "MCP server for Tyrekick \u2014 pull reviewer feedback from your Cloudflare Worker into Claude Code (or any MCP client) and resolve it as you fix things.",
+  "description": "MCP server for Tyrekick — pull reviewer feedback from your Cloudflare Worker into Claude Code (or any MCP client) and resolve it as you fix things.",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.1",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
