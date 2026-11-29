@@ -38,11 +38,11 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.48.0",
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.25.12",
     "jsdom": "^25.0.0",
     "typescript": "^5.6.0",
-    "vitest": "^2.1.0",
-    "wrangler": "^4.107.0"
+    "vitest": "^4.1.11",
+    "wrangler": "^4.150.0"
   },
   "repository": {
     "type": "git",
